@@ -1,0 +1,166 @@
+/* forside  */
+
+@media (width>=900px) {
+
+.grid_2-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+.cta-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; 
+    text-align: right;
+    position: relative; 
+    width: 100%; 
+    padding-right: 40px; 
+}
+
+
+
+
+/* om ocd  */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px; 
+    text-align: center;
+}
+
+.info-box {
+    background: white;
+    padding: 8px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 50px;
+    
+}
+
+.info-box img {
+    width: 80px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.info-box h3 {
+    font-family: 'Beiruti';
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.info-box p {
+    font-family: 'Beiruti';
+    font-size: 1em;
+    color: solid black; 
+    text-align: justify;
+}
+
+.symptoms-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px; 
+}
+
+
+/* tal om det  */
+
+
+
+
+
+
+
+
+
+/* værktøjskassen  */
+
+.container {
+    display: flex;
+    justify-content: center; 
+    gap: 10px; 
+    width: 100%;
+    max-width: 900px; 
+    position: relative;
+    margin-top: 0; 
+    padding-top: 0; 
+}
+
+
+
+
+.container .column:hover {
+    transform: scale(1.2); 
+}
+
+.column {
+    width: 200px; 
+    height: 300px; 
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+    z-index: 1; 
+    overflow: hidden; 
+}
+
+.column:hover {
+    transform: scale(1.2); 
+    z-index: 10; 
+}
+
+.column:hover .column-image {
+    opacity: 0; 
+}
+
+.column:hover .column-text {
+    opacity: 1; 
+}
+
+.column:hover .h2 { 
+    opacity: 1; 
+}
+
+.column-image {
+    width: 80%;
+    height: auto;
+    object-fit: cover; 
+    transition: opacity 0.3s ease-in-out; 
+    opacity: 1; 
+}
+
+
+.column-text {
+    font-family: 'Beiruti';
+    font-style: normal;
+    position: absolute;
+    bottom: 10px; 
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 10px;
+    color: black;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out; 
+}
+}
+
+
+
+
+
+
+
+
+

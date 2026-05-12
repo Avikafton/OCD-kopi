@@ -1,0 +1,514 @@
+@font-face {
+    font-family: Beiruti-Bold-ttf;
+    src: url(../OCD/fonts/Beiruti/Beiruti-VariableFont_wght.ttf);
+}
+
+@media (width>=900px) {
+
+}
+
+/* generelt  */
+
+* {
+    margin: 0 auto; 
+    padding: 0 auto;  
+    box-sizing: border-box;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: justify;
+    margin-top: 100px;
+    padding: 20px
+}
+
+body, header {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    margin: 0 auto;
+    justify-content: center;
+}
+
+h2 {
+    padding-top: 35px;
+}
+
+h1, h2, p {
+    font-family: 'Beiruti';
+    margin: 10px 0;
+} 
+
+h3 {
+    font-family: 'Beiruti';
+    margin-bottom: 20px;
+    padding-top: 20px;
+}
+
+img {
+    width: 100%; 
+    height: auto;  
+}
+
+
+
+
+/* header  */
+
+header {
+    font-family: 'Beiruti';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative; 
+    top: 0;
+    width: 100%;
+    padding: 10px;
+    z-index: 1000; 
+}
+
+.logo {
+    max-height: 80px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.left-nav, .right-nav {
+    display: flex;
+    flex: 1; 
+    justify-content: flex-end; 
+} 
+
+.right-nav {
+    justify-content: flex-start; 
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px; 
+}
+
+
+nav ul li a {
+    font-family: 'Beiruti';
+    position: relative;
+    text-decoration: none;
+    color: black;
+    font-size: 1.5em;
+    padding: 12px 12px;
+    transition: color 0.8s ease-in-out;
+} 
+
+nav ul li a:hover {
+    color: transparent;
+    position: relative;
+    background-image: url('img/hover.webp'); 
+    background-size: 150px; 
+    background-repeat: no-repeat; 
+    background-position: center;
+    transform: translate(-50%, -50%)
+}
+
+
+
+
+/* forside */
+ 
+.cta-forside {
+    display: flex;
+    justify-content: flex-end; 
+    width: 100%;
+}
+
+.left-side {
+    width: 50%; 
+    font-family: 'Beiruti';
+    font-size: 1.3em;
+    margin-left: 0;
+    margin-top: 0%;
+    margin-bottom: 0%;
+}
+
+.right-side {
+    width: 22%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0; 
+    margin-bottom: 0%;
+}
+
+.gif-image img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin-top: 0; 
+    margin-bottom: 0;
+}
+
+
+blockquote {
+    font-style: italic;
+    font-family: 'Beiruti';
+    font-size: 55px;
+    color: #3f286e;
+    border-left: 4px #3f286e; 
+    padding-left: 15px;
+    max-width: 400px;
+}
+
+
+.back_1 {
+    position: fixed;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    height: auto; 
+    max-height: 80%;
+    z-index: -1; 
+}
+
+
+
+.text-container {
+    display: flex;
+    justify-content: space-between; 
+    margin-bottom: 50px;
+    margin-top: 0;
+    gap: 45px;
+}
+
+.text-intro {
+    font-family: 'Beiruti';
+    font-size: 1.3em;
+    max-width: 50%; 
+    margin-left: 0; 
+    text-align: left; 
+    text-align: justify;
+    padding-right: 22px;
+}
+
+
+.text-forside,
+.text-forside2 {
+    margin-top: 0;
+    flex: 1;
+    font-family: 'Beiruti';
+    font-size: 1.3em;
+    max-width: 50%; 
+}
+
+
+blockquote {
+    font-family: 'Beiruti';
+    font-size: 2.5em;
+    border-right: 4px solid #3f286e; 
+    padding-right: 20px; 
+    font-style: bold italic; 
+    text-align: center; 
+    max-width: 90%; 
+  }
+
+  
+.img-forside img {
+    margin-left: 25px;
+    /* margin-bottom: 150px; */
+    max-width: 100%; 
+    height: auto; 
+  }
+
+
+.container-forside {
+    display: flex; 
+    justify-content: space-between; 
+    margin-top: ;
+    margin-bottom: ;
+  }
+  
+
+.text-forside ul {
+    font-family: 'Beiruti'; 
+    list-style-type: numbers; 
+    margin-top: 80px;
+  }
+  
+
+.text-forside li {
+    margin-bottom: 15px; 
+  }
+
+
+.liste ul {
+    font-size: 1.5em;
+    font-weight: 400;
+  }
+
+
+.cta-container {
+    text-align: center; 
+    position: relative;
+}
+
+.cta-button {
+    display: inline-block;
+    background-image: url('img/cta.webp'); 
+    background-size: cover; 
+    background-position: center; 
+    width: 140px; 
+    height: 130px; 
+    align-content: center;
+    text-align: center; 
+    color: transparent; 
+    cursor: pointer; 
+    position: relative; 
+    float: right;
+    margin-right: 40px; 
+    margin-bottom: 150px;
+}
+
+.cta-text {
+    font-family: 'Beiruti';
+    font-size: 20px;
+    color: black; 
+    font-weight: bolder;
+    position: absolute; 
+    top: 50%;
+    left: 50%; 
+    transform: translate(-50%, -50%);  
+}
+
+.cta-button:hover {
+    transform: scale(1.05); 
+}
+
+.cta-button:active {
+    transform: scale(0.98); 
+}
+
+
+/* .cta-button {
+    font-family: 'Beiruti';
+    float: right;
+    margin-right: 55px;
+    padding: 10px 20px;
+    background-color: #c3bae3;
+    color: white;
+    text-decoration: none;
+    border-radius: 18px;
+    box-shadow: inset;
+    font-size: 1em;
+    font-weight: bold;
+    margin-bottom: 150px;
+  }   
+
+.cta-button:hover {
+    background-color: #3f286e; 
+  }  */
+
+
+h2 {
+    font-family: 'Beiruti';
+    color:#3f286e;
+}
+
+ul { 
+    font-family: 'Beiruti';
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.question {
+    font-family: 'Beiruti';
+    font-size: 1.5em;
+    color: #3f286e;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+
+
+
+/* om ocd  */
+
+.image-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 100px; 
+    max-width: 600px; 
+    position: absolute;
+    top: 50px;
+    margin-left: 10%;
+}
+
+
+.image-box {
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+}
+ 
+
+.image-box img {
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.stickman img {
+    max-width: 100%;
+    width: 180px;
+}
+
+
+.intro-container {
+    display: flex;
+    margin-bottom: 20px; 
+}
+
+
+.intro-text {
+    font-size: 1.3em;
+    align-items: justify;
+    margin-bottom: 20px;
+}
+
+
+.symptom {
+    padding: 20px; 
+    border-radius: 15px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+.symptom h3 {
+    font-family: 'Beiruti';
+    color: solid black; 
+    font-size: 1.4em; 
+}
+
+.symptom p {
+    color: solid black;  
+    font-size: 1.3em; 
+}
+
+
+
+/* værktøjskassen  */
+
+.column-text {
+    max-width: 90%; 
+    width: 90%; 
+    text-align: justify;
+    font-size: 1em !important; 
+    font-weight: normal !important; 
+    line-height: 1.2 !important; 
+}
+
+.column-text p {
+    font-size: 1em !important; 
+    font-weight: normal !important; 
+}
+
+
+
+/* footer  */
+
+footer {
+    display: flex;
+    width: 8%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    text-align: center;
+    font-weight: normal;
+}
+
+.footer-logo {
+    max-height: 40px;
+    width: auto;
+}
+
+
+
+/* tal om det */
+
+
+.intro {
+    font-family: 'Beiruti';
+    font-size: 1.3em;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.grid-item {
+    background-color: transparent;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.text-section {
+    width: 60%; 
+    font-family: 'Beiruti', sans-serif;
+    font-size: 1.3em;
+    margin-left: 0;
+}
+
+.call-container {
+    font-family: 'Beiruti';
+    font-size: 1.3em;
+    justify-content: center;
+    margin-top: 10px;
+    padding: 0%;
+}
+
+.call-text {
+    margin-top: 0%;
+    margin-bottom: 80px;
+
+}
+
+.call-button { 
+    display: inline-block;
+    background-image: url('img/call.webp'); 
+    background-size: cover; 
+    background-position: center; 
+    width: 80px; 
+    height: 80px; 
+    align-content: center;
+    text-align: center; 
+    color: transparent; 
+    cursor: pointer; 
+    position: absolute; 
+    margin-top: 80px; 
+}
+
+.call-button:hover {
+    transform: scale(1.05); 
+}
+
+.call-button:active {
+    transform: scale(0.98); 
+}
+
+
+
